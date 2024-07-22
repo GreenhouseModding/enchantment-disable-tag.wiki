@@ -13,7 +13,7 @@ Feel free to ask any questions within the Greenhouse Modding Discord's #support-
 https://discord.greenhouseteam.dev/
 
 # The Directory Hierarchy
-First, create a folder within your world's datapacks directory. Alternatively if you need this across every world you should use a global data pack loading mod such as [OpenLoader](https://modrinth.com/mod/open-loader).
+First, create a folder within your world folder's `datapacks` directory. Alternatively if you need this across every world you should use a global data pack loading mod such as [OpenLoader](https://modrinth.com/mod/open-loader).
 
 We will refer to the root folder as `root` for this guide.
 
