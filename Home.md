@@ -45,7 +45,7 @@ The below's `pack_format` matches 1.21's value so if you need an earlier or late
 {
   "pack": {
     "pack_format": 48,
-    "description": "This is an example pack.mcmeta description, please swap me out with something more descriptive!"
+    "description": "This is an example pack.mcmeta description. Please swap me out with something more descriptive!"
   }
 }
 ```
