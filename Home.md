@@ -6,6 +6,7 @@ Enchantment Disable Tag uses an internal Minecraft system called data packs. The
 This page should serve as a guide on how to create a basic data pack to disable enchantments.
 
 Knowledge of the JSON file format may help with understanding this guide, if you feel stuck at any point and don't know certain JSON, that's the first step to understanding this guide. Please do look up anything you don't understand.
+
 This guide will contain topics such as JSON Objects and JSON Arrays, so if you don't know what those are, you're best to look up JSON notation. Trust me when I say it's simple.
 
 Feel free to ask any questions within the Greenhouse Modding Discord's #support-and-bug-reports or #enchantment-disable-tag channels.
