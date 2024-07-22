@@ -59,7 +59,7 @@ The disabled tag's contents can be changed by any datapack with a file named `di
 ## Notated Example
 > WARNING!
 > Make sure to use the usable example below this commented one, JSON does not support comments and may throw an error whilst reading it.
-```json
+```jsonc
 {
   "replace": false, // If you want to override other datapacks modifying the same tag, set this to true.
   "values": [
