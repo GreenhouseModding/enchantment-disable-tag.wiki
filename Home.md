@@ -17,6 +17,7 @@ First, create a folder within your world's datapacks directory. Alternatively if
 We will refer to the root folder as `root` for this guide.
 
 The hierarchy should be as follows
+```
 -root
 |-pack.mcmeta
 |-data
@@ -24,6 +25,7 @@ The hierarchy should be as follows
   |-tags
    |-enchantment
     |-disabled.json
+```
 
 First, you will need to make a `data` folder within the `root` folder, this is where any data goes in.
 
