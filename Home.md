@@ -72,7 +72,14 @@ The disabled tag's contents can be changed by any datapack with a file named `di
     // Another enchantment to disable!
     "minecraft:bane_of_arthropods"
     // You can also specify tags by using a # in front of the id.
-    "#minecraft:treasure"
+    "#minecraft:treasure",
+    // If you have an enchantment that is not guaranteed to be loaded, you may do the following to make 
+    // the tag not error when missing.
+    // This is good for integrations with certain mods.
+    {
+       "id": "mod:modded_enchantment",
+       "required": false
+    }
   ]
 }
 ```
