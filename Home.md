@@ -54,7 +54,13 @@ The below's `pack_format` matches 1.21's value so if you need an earlier or late
 If you wish to know more about pack.mcmeta files. [You can read the Minecraft Wiki page on them here.](https://minecraft.wiki/w/Pack.mcmeta)
 
 # The enchantmentdisabletag:disabled tag
-The disabled tag's contents can be changed by any datapack with a file named `disabled.json`, within the `data/enchantmentdisabletag/tags/enchantment` folder. Create a folder named `enchantmentdisabletag` within the `data` folder you made earlier, this is the namespace of the mod, and is a hard-coded reference point in the mod. Then create folder named `tags`, this is where any tags go, tags can be of any registry, not just enchantments. Then create an folder named `enchantment`, this is where the disabled tag will go and what tells the game that it's an enchantment tag.
+The disabled tag's contents can be changed by any datapack with a file named `disabled.json`, within the `data/enchantmentdisabletag/tags/enchantment` folder. 
+
+First, create a folder named `enchantmentdisabletag` within the `data` folder you made earlier, this is the namespace of the mod, and is a hard-coded reference point in the mod. 
+
+Then create a folder named `tags`, this is where any tags go, tags can be of any registry, not just enchantments. 
+
+Then create a folder named `enchantment`, this is where the disabled tag will go and what tells the game that it's an enchantment tag.
 
 ## Notated Example
 > WARNING!
