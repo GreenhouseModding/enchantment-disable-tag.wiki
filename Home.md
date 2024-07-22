@@ -89,7 +89,7 @@ The disabled tag's contents can be changed by any datapack with a file named `di
 }
 ```
 
-If you wish to know more about tags files, or want to see the tags that exist within the vanilla game. [You can read the Minecraft Wiki page on tags here.](https://minecraft.wiki/w/Tag)
+If you wish to know more about tag files, or want to see the tags that exist within the vanilla game. [You can read the Minecraft Wiki page on tags here.](https://minecraft.wiki/w/Tag)
 
 # You're Done!
 There's many things that can be modified through data packs, this may have been a first step for you, but if you were happy with this process, more and more of Minecraft Java Edition is becoming modifiable through the usage of data packs. I would recommend looking up what's possible with data packs. People have made things that I wouldn't even be able to make as a modder.
