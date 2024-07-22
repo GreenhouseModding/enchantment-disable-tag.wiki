@@ -35,6 +35,7 @@ pack.mcmeta is a file that tells the game that your folder is a data pack. This 
 If you create resource packs, you may be familiar with this file. However, data pack pack.mcmeta has a different pack format value.
 
 [This link has every pack.mcmeta pack_format value for each update. Look here if you don't know what the pack format for your specific Minecraft version is.](https://minecraft.wiki/w/Pack_format)
+
 Alternatively, you may use [Misode's pack.mcmeta generator](https://misode.github.io/pack-mcmeta/) to generate this part of the step, along with a root directory
 
 The below's `pack_format` matches 1.21's value so if you need an earlier or later version, you can swap this value out.
