@@ -76,7 +76,7 @@ Then create a folder named `enchantment`, this is where the disabled tag will go
     // Below would disable the Sharpness Enchantment.
     "minecraft:sharpness",
     // Another enchantment to disable!
-    "minecraft:bane_of_arthropods"
+    "minecraft:bane_of_arthropods",
     // You can also specify tags by using a # in front of the id.
     "#minecraft:treasure",
     // If you have an enchantment that is not guaranteed to be loaded, you may do the following to make 
@@ -96,7 +96,7 @@ Then create a folder named `enchantment`, this is where the disabled tag will go
   "replace": false,
   "values": [
     "minecraft:sharpness",
-    "minecraft:bane_of_arthropods"
+    "minecraft:bane_of_arthropods",
     "#minecraft:treasure"
   ]
 }
