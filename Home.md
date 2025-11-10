@@ -9,8 +9,8 @@ Knowledge of the JSON file format may help with understanding this guide, if you
 
 This guide will contain topics such as JSON Objects and JSON Arrays, so if you don't know what those are, you're best to look up JSON notation. Trust me when I say it's simple.
 
-Feel free to ask any questions within the Greenhouse Modding Discord's #support-and-bug-reports or #enchantment-disable-tag channels.
-https://discord.greenhouseteam.dev/
+Feel free to ask any questions within the Greenhouse Modding Discord's #minecraft-modding channel.
+https://discord.greenhouse.lgbt/
 
 # The Directory Hierarchy
 First, create a folder within your world folder's `datapacks` directory. Alternatively if you need this across every world you should use a global data pack loading mod such as [OpenLoader](https://modrinth.com/mod/open-loader).
